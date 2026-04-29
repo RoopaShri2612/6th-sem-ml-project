@@ -51,9 +51,9 @@ Deploy on cloud (AWS / Render / etc.)
 Enhance UI
 
 👩‍💻 Contributors
-RoopaShri
-Mahalakshmi P
-Meghana Hiremath
+RoopaShri K ,
+Mahalakshmi P ,
+Meghana Hiremath ,
 Sanchitha Hiremath
 
 📜 License

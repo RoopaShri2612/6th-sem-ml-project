@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Health Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="chatbox">
+            <div class="chatbox__header">
+                <div class="chatbox__header-content">
+                    <div class="avatar">
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=healthbot&backgroundColor=10b981" alt="Bot Avatar">
+                        <span class="status-indicator"></span>
+                    </div>
+                    <div class="header-text">
+                        <h2>Aura Health AI</h2>
+                        <p>24/7 Intelligent Health Companion</p>
+                    </div>
+                </div>
+                <button class="settings-btn" id="clear-btn" title="Clear Chat">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                </button>
+            </div>
+            
+            <div class="chatbox__messages">
+                <div class="messages__item messages__item--operator">
+                    <div class="msg-bubble">
+                        <div class="msg-content">
+                            Hello! I am Aura, your AI Public Health Assistant. I'm here to provide information about diseases, symptoms, and preventive guidance. How can I help you today?
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chatbox__footer">
+                <div class="input-container">
+                    <input type="text" placeholder="Describe your symptoms or ask a health question..." id="user-input" autocomplete="off">
+                    <button class="send__button" id="send-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </div>
+                <div class="footer-note">Medical advice is for informational purposes. Consult a doctor for clinical diagnosis.</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

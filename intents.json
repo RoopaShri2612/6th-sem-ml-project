@@ -1,0 +1,173 @@
+{
+  "intents": [
+    {
+      "intent": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "How are you",
+        "Is anyone there?",
+        "Hello",
+        "Good day",
+        "What's up",
+        "Greetings"
+      ],
+      "responses": [
+        "Hello! I am your AI Health Assistant. How can I help you today?",
+        "Hi there! I'm here to provide health information. What's on your mind?",
+        "Greetings! How can I assist you with your health inquiries?"
+      ]
+    },
+    {
+      "intent": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "I am leaving",
+        "Have a Good day",
+        "Talk to you later"
+      ],
+      "responses": [
+        "Take care of your health! Goodbye.",
+        "Stay healthy! See you later.",
+        "Goodbye! Don't hesitate to reach out if you need more health information."
+      ]
+    },
+    {
+      "intent": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thanks a lot",
+        "Appreciate it"
+      ],
+      "responses": [
+        "You're welcome! Let me know if you need anything else.",
+        "Glad I could help!",
+        "Any time! Stay healthy."
+      ]
+    },
+    {
+      "intent": "fever_symptoms",
+      "patterns": [
+        "I have a high temperature",
+        "My body is burning up",
+        "I feel feverish",
+        "Got the chills and sweating",
+        "My temperature is above normal",
+        "Feeling very hot",
+        "I think I caught a fever"
+      ],
+      "responses": [
+        "It sounds like you might have a fever. Ensure you get plenty of rest, drink fluids to stay hydrated, and take over-the-counter fever reducers if necessary. If your fever exceeds 103°F (39.4°C) or lasts more than a few days, please see a doctor immediately."
+      ]
+    },
+    {
+      "intent": "covid_info",
+      "patterns": [
+        "What are the symptoms of Covid-19?",
+        "How do I know if I have coronavirus?",
+        "Signs of covid",
+        "I lost my sense of smell and taste",
+        "Having trouble breathing and a dry cough"
+      ],
+      "responses": [
+        "Common symptoms of COVID-19 include fever, dry cough, fatigue, and loss of taste or smell. In severe cases, difficulty breathing may occur. If you suspect you have COVID-19, please isolate yourself, get tested, and consult a healthcare professional."
+      ]
+    },
+    {
+      "intent": "malaria_prevention",
+      "patterns": [
+        "How to prevent malaria?",
+        "What should I do to avoid getting malaria?",
+        "Ways to stop mosquito bites",
+        "Protection against malaria",
+        "Is there a vaccine for malaria?"
+      ],
+      "responses": [
+        "To prevent malaria, use mosquito nets (preferably insecticide-treated) when sleeping, apply insect repellent, wear long-sleeved clothing, and eliminate standing water around your home. If traveling to a high-risk area, consult a doctor about antimalarial medication."
+      ]
+    },
+    {
+      "intent": "headache_relief",
+      "patterns": [
+        "My head hurts badly",
+        "I have a severe headache",
+        "Experiencing a migraine",
+        "My head is throbbing",
+        "How to cure a headache?"
+      ],
+      "responses": [
+        "For a headache, try resting in a quiet, dark room. Apply a hot or cold compress to your head or neck. Stay hydrated, and you can take over-the-counter pain relievers like ibuprofen or acetaminophen. If the headache is unusually severe, sudden, or accompanied by visual disturbances, seek immediate medical attention."
+      ]
+    },
+    {
+      "intent": "stomach_ache",
+      "patterns": [
+        "My stomach hurts",
+        "Feeling nauseous",
+        "I have abdominal pain",
+        "My tummy is aching",
+        "I feel like vomiting"
+      ],
+      "responses": [
+        "A stomach ache can be caused by indigestion, gas, or a viral infection. Drink clear liquids like water or broth to stay hydrated. Avoid solid, spicy, or greasy foods until you feel better. If the pain is severe, lasts for days, or you have persistent vomiting, please see a doctor."
+      ]
+    },
+    {
+      "intent": "diabetes_awareness",
+      "patterns": [
+        "What are the early signs of diabetes?",
+        "How do I know if my blood sugar is high?",
+        "Symptoms of diabetes",
+        "I feel thirsty all the time and urinate frequently",
+        "Feeling unusually tired and hungry"
+      ],
+      "responses": [
+        "Early signs of diabetes may include frequent urination, excessive thirst, extreme hunger, unexplained weight loss, fatigue, and blurred vision. If you are experiencing these symptoms, it's important to consult a healthcare provider for a blood sugar test."
+      ]
+    },
+    {
+      "intent": "healthy_diet",
+      "patterns": [
+        "How can I eat healthier?",
+        "What is a balanced diet?",
+        "Tips for good nutrition",
+        "Foods to improve immunity",
+        "What should I eat to stay fit?"
+      ],
+      "responses": [
+        "A balanced diet includes a variety of fruits, vegetables, whole grains, lean proteins, and healthy fats. To boost your immunity, focus on foods rich in Vitamin C, Zinc, and antioxidants. Remember to stay hydrated by drinking plenty of water and limit processed foods and excess sugar."
+      ]
+    },
+    {
+      "intent": "mental_health",
+      "patterns": [
+        "I feel anxious and stressed",
+        "Having trouble sleeping and feeling down",
+        "How to manage stress?",
+        "I feel depressed",
+        "My mental health is poor"
+      ],
+      "responses": [
+        "Mental health is just as important as physical health. Try practicing mindfulness, deep breathing exercises, or physical activity to manage stress. Ensure you're getting enough sleep. If you are feeling overwhelmed, anxious, or depressed, please consider reaching out to a mental health professional or counselor. You don't have to face this alone."
+      ]
+    },
+    {
+      "intent": "common_cold",
+      "patterns": [
+        "I have a cold",
+        "My nose is runny",
+        "I'm sneezing a lot",
+        "Got a sore throat and cough",
+        "Caught a cold",
+        "Stuffy nose"
+      ],
+      "responses": [
+        "It seems like you have caught a common cold. Make sure to get plenty of rest, drink warm fluids, and stay hydrated. You can use saline nasal drops or throat lozenges for relief. If your symptoms worsen or last more than a week, consider seeing a doctor."
+      ]
+    }
+  ]
+}
